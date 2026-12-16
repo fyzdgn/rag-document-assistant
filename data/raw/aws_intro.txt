@@ -1,0 +1,5 @@
+Amazon Web Services is a cloud computing platform.
+Amazon EC2 provides virtual servers in the cloud.
+Amazon S3 is an object storage service.
+AWS Lambda allows developers to run code without managing servers.
+AWS IAM manages access and permissions for AWS resources.
