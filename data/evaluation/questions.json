@@ -1,0 +1,39 @@
+
+[
+    {
+        "question": "How can I run code without managing servers?",
+        "relevant_chunk_ids": [3]
+    },
+    {
+        "question": "Where can I store my files in the cloud?",
+        "relevant_chunk_ids": [2]
+    },
+    {
+        "question": "How can I control user permissions?",
+        "relevant_chunk_ids": [4]
+    },
+    {
+        "question": "Which AWS service provides virtual servers?",
+        "relevant_chunk_ids": [1]
+    },
+    {
+        "question": "What is Amazon Web Services?",
+        "relevant_chunk_ids": [0]
+    },
+    {
+        "question": "Which service provides object storage?",
+        "relevant_chunk_ids": [2]
+    },
+    {
+        "question": "How do I bake a chocolate cake?",
+        "relevant_chunk_ids": []
+    },
+    {
+        "question": "Who invented the telephone?",
+        "relevant_chunk_ids": []
+    },
+    {
+        "question": "How much does Amazon EC2 cost per hour?",
+        "relevant_chunk_ids": []
+    }
+]
