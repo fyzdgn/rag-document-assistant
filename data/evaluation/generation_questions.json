@@ -1,0 +1,39 @@
+
+[
+    {
+    "question": "How can I run code without managing servers?",
+    "answerable": true,
+    "expected_answer": ["AWS Lambda", "Lambda"],
+    "expected_chunk_ids": [3]
+    },
+    {
+        "question": "Where can I store my files in the cloud?",
+        "answerable": true,
+        "expected_answer": "Amazon S3",
+        "expected_chunk_ids": [2]
+    },
+    {
+        "question": "How can I control user permissions?",
+        "answerable": true,
+        "expected_answer": "AWS IAM",
+        "expected_chunk_ids": [4]
+    },
+    {
+        "question": "How much does Amazon EC2 cost per hour?",
+        "answerable": false,
+        "expected_answer": null,
+        "expected_chunk_ids": []
+    },
+    {
+        "question": "How do I bake a chocolate cake?",
+        "answerable": false,
+        "expected_answer": null,
+        "expected_chunk_ids": []
+    },
+    {
+        "question": "Who invented the telephone?",
+        "answerable": false,
+        "expected_answer": null,
+        "expected_chunk_ids": []
+    }
+]

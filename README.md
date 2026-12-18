@@ -104,3 +104,53 @@ Developed as a hands-on AI engineering portfolio project using AI-assisted pair 
 ## License
 
 MIT
+
+
+## Generation Evaluation
+
+The project includes a generation evaluation framework
+for measuring the reliability of locally generated answers.
+
+### Evaluation Features
+
+- Answer keyword matching with accepted aliases
+- Citation extraction and validation
+- Manual claim-level groundedness evaluation
+- Retrieval-level and generation-level abstention
+- Duplicate claim prevention
+- Structured JSON evaluation reports
+
+### Prompt Optimization Results
+
+The original prompt was compared with an improved
+few-shot prompt using the same Qwen2.5 3B model.
+
+| Metric | Baseline | Improved |
+|---|---:|---:|
+| Keyword Match Rate | 100% | 100% |
+| Mean Groundedness | 54.17% | 100% |
+| Citation Coverage (answerable) | 0% | 100% |
+| Clean Abstention Rate | 66.67% | 100% |
+| Unsupported Claims | 6 | 0 |
+
+The baseline groundedness score was manually corrected
+to account for inconsistent claim annotations.
+
+These preliminary results are based on a small
+development dataset containing six questions and five
+document chunks. They do not represent general model
+performance.
+
+### Run Generation Evaluation
+
+```bash
+python evaluate_generation.py
+```
+
+### Run Unit Tests
+
+```bash
+python -m pytest -v
+```
+
+Current test suite: 37 passing unit tests.

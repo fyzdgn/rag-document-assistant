@@ -1,0 +1,216 @@
+{
+    "summary": {
+        "total_questions": 6,
+        "keyword_match_rate": 1,
+        "keyword_evaluated_answers": 3,
+        "mean_groundedness": 1.0,
+        "groundedness_evaluated_answers": 3,
+        "mean_citation_validity": 1.0,
+        "citation_evaluated_answers": 3,
+        "answered_questions": 3,
+        "missing_citations": 0,
+        "abstention_counts": {
+            "answered": 3,
+            "correct_abstention": 3
+        }
+    },
+    "results": [
+        {
+            "question": "How can I run code without managing servers?",
+            "answerable": true,
+            "expected_answer": [
+                "AWS Lambda",
+                "Lambda"
+            ],
+            "generated_answer": "Lambda allows developers to run code without managing servers. [Source 1]",
+            "retrieved_sources": [
+                {
+                    "text": "Lambda allows developers to run code without managing servers. AWS",
+                    "score": 0.6202753186225891,
+                    "source": "aws_intro.txt",
+                    "chunk_id": 3,
+                    "rerank_score": 6.712019920349121
+                },
+                {
+                    "text": "servers. AWS IAM manages access and permissions for AWS resources.",
+                    "score": 0.33744001388549805,
+                    "source": "aws_intro.txt",
+                    "chunk_id": 4,
+                    "rerank_score": -6.740478515625
+                }
+            ],
+            "keyword_match": true,
+            "citation_evaluation": {
+                "citations": [
+                    1
+                ],
+                "valid_citations": [
+                    1
+                ],
+                "invalid_citations": [],
+                "citation_validity_rate": 1.0
+            },
+            "claims": [
+                {
+                    "text": "Lambda allows developers to run code without managing servers.",
+                    "supported": true
+                }
+            ],
+            "groundedness": 1.0,
+            "abstained": false,
+            "abstention_stage": null,
+            "abstention_result": "answered"
+        },
+        {
+            "question": "Where can I store my files in the cloud?",
+            "answerable": true,
+            "expected_answer": "Amazon S3",
+            "generated_answer": "Amazon S3 is an object storage service. [Source 1]",
+            "retrieved_sources": [
+                {
+                    "text": "Amazon S3 is an object storage service. AWS Lambda allows",
+                    "score": 0.5021917819976807,
+                    "source": "aws_intro.txt",
+                    "chunk_id": 2,
+                    "rerank_score": -8.193205833435059
+                },
+                {
+                    "text": "Amazon EC2 provides virtual servers in the cloud. Amazon S3",
+                    "score": 0.4597102403640747,
+                    "source": "aws_intro.txt",
+                    "chunk_id": 1,
+                    "rerank_score": -8.585460662841797
+                }
+            ],
+            "keyword_match": true,
+            "citation_evaluation": {
+                "citations": [
+                    1
+                ],
+                "valid_citations": [
+                    1
+                ],
+                "invalid_citations": [],
+                "citation_validity_rate": 1.0
+            },
+            "claims": [
+                {
+                    "text": "Amazon S3 is an object storage service.",
+                    "supported": true
+                }
+            ],
+            "groundedness": 1.0,
+            "abstained": false,
+            "abstention_stage": null,
+            "abstention_result": "answered"
+        },
+        {
+            "question": "How can I control user permissions?",
+            "answerable": true,
+            "expected_answer": "AWS IAM",
+            "generated_answer": "AWS IAM manages access and permissions for AWS resources. [Source 1]",
+            "retrieved_sources": [
+                {
+                    "text": "servers. AWS IAM manages access and permissions for AWS resources.",
+                    "score": 0.3191574811935425,
+                    "source": "aws_intro.txt",
+                    "chunk_id": 4,
+                    "rerank_score": -6.126059532165527
+                }
+            ],
+            "keyword_match": true,
+            "citation_evaluation": {
+                "citations": [
+                    1
+                ],
+                "valid_citations": [
+                    1
+                ],
+                "invalid_citations": [],
+                "citation_validity_rate": 1.0
+            },
+            "claims": [
+                {
+                    "text": "AWS IAM manages access and permissions for AWS resources.",
+                    "supported": true
+                }
+            ],
+            "groundedness": 1.0,
+            "abstained": false,
+            "abstention_stage": null,
+            "abstention_result": "answered"
+        },
+        {
+            "question": "How much does Amazon EC2 cost per hour?",
+            "answerable": false,
+            "expected_answer": null,
+            "generated_answer": "No relevant information found.",
+            "retrieved_sources": [
+                {
+                    "text": "Amazon EC2 provides virtual servers in the cloud. Amazon S3",
+                    "score": 0.36538076400756836,
+                    "source": "aws_intro.txt",
+                    "chunk_id": 1,
+                    "rerank_score": -3.9053432941436768
+                },
+                {
+                    "text": "Amazon Web Services is a cloud computing platform. Amazon EC2",
+                    "score": 0.4905637502670288,
+                    "source": "aws_intro.txt",
+                    "chunk_id": 0,
+                    "rerank_score": -4.295414447784424
+                }
+            ],
+            "keyword_match": null,
+            "citation_evaluation": {
+                "citations": [],
+                "valid_citations": [],
+                "invalid_citations": [],
+                "citation_validity_rate": null
+            },
+            "claims": [],
+            "groundedness": null,
+            "abstained": true,
+            "abstention_stage": "generation",
+            "abstention_result": "correct_abstention"
+        },
+        {
+            "question": "How do I bake a chocolate cake?",
+            "answerable": false,
+            "expected_answer": null,
+            "generated_answer": "No relevant information found.",
+            "retrieved_sources": [],
+            "keyword_match": null,
+            "citation_evaluation": {
+                "citations": [],
+                "valid_citations": [],
+                "invalid_citations": [],
+                "citation_validity_rate": null
+            },
+            "claims": [],
+            "groundedness": null,
+            "abstained": true,
+            "abstention_stage": "retrieval",
+            "abstention_result": "correct_abstention"
+        },
+        {
+            "question": "Who invented the telephone?",
+            "answerable": false,
+            "expected_answer": null,
+            "generated_answer": "No relevant information found.",
+            "retrieved_sources": [],
+            "keyword_match": null,
+            "citation_evaluation": {
+                "citations": [],
+                "valid_citations": [],
+                "invalid_citations": [],
+                "citation_validity_rate": null
+            },
+            "claims": [],
+            "groundedness": null,
+            "abstained": true,
+            "abstention_stage": "retrieval",
+            "abstention_result": "correct_abstention"
+        }
+    ]
+}
