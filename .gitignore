@@ -21,3 +21,9 @@ __pycache__/
 
 # Generated data
 data/processed/
+
+# Private test documents
+data/raw/CaseStudy-RfP.pdf
+
+# Keep local PDF documents private
+data/raw/**/*.pdf

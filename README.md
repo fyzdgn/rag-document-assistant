@@ -154,3 +154,90 @@ python -m pytest -v
 ```
 
 Current test suite: 37 passing unit tests.
+
+
+## PDF & Multi-Document Support
+
+The RAG pipeline supports TXT and text-based PDF documents, including page-level metadata and cross-document question answering.
+
+### Features
+
+- Unified document loading for TXT and PDF files
+- Page-aware document chunking
+- SHA-256-based document identity and content hashing
+- Incremental indexing of new and modified documents
+- Duplicate prevention through deterministic chunk identifiers
+- Automatic removal of stale chunks after document updates
+- Document-level deletion and metadata filtering
+- Protection against accidental index replacement with empty documents
+- Cross-document answer generation with source citations
+- Local inference using Qwen2.5 3B through Ollama
+
+### Incremental Indexing
+
+The indexing pipeline checks three properties before generating embeddings:
+
+1. Document identity
+2. Document content hash
+3. Index configuration signature
+
+Unchanged documents are skipped, avoiding unnecessary embedding computation. Modified documents are reindexed, and outdated chunks are removed.
+
+### Multi-Document Usage
+
+Create a synthetic sample PDF:
+
+```bash
+python create_sample_pdf.py
+```
+
+Index documents:
+
+```bash
+python index_multi_documents.py
+```
+
+Start the multi-document RAG assistant:
+
+```bash
+python demo_multi_rag.py
+```
+
+Demonstrate document lifecycle management:
+
+```bash
+python demo_document_management.py
+```
+
+### Testing
+
+The project currently contains 70 passing automated tests covering document ingestion, chunking, document identity, PDF loading, generation evaluation, vector storage, metadata filtering and incremental indexing.
+
+```bash
+python -m pytest -v
+```
+
+### Generation Regression Results
+
+| Metric | Result |
+|---|---:|
+| Keyword match rate | 100% |
+| Mean manually evaluated groundedness | 100% |
+| Citation validity | 100% |
+| Correct abstention | 3/3 |
+| Missing citations | 0 |
+
+These results are based on a small six-question development dataset and should not be interpreted as general model accuracy.
+
+### Known Limitations
+
+- Scanned PDFs requiring OCR are not currently supported.
+- Complex PDF layouts and character encoding may affect text extraction.
+- The local language model remains sensitive to question phrasing and may occasionally abstain despite sufficient evidence.
+- Document replacement is not fully transactional.
+- Moving a document to another path creates a new document identity.
+- Local vector databases are not encrypted.
+- PyMuPDF dependency licensing requires further review before distribution.
+- Larger independent evaluation datasets are needed to assess generalization.
+
+Private documents and generated vector databases are excluded from version control.

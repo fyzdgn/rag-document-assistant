@@ -22,7 +22,7 @@
                 "AWS Lambda",
                 "Lambda"
             ],
-            "generated_answer": "Lambda allows developers to run code without managing servers. [Source 1]",
+            "generated_answer": "You can run code without managing servers by using AWS Lambda [Source 1].",
             "retrieved_sources": [
                 {
                     "text": "Lambda allows developers to run code without managing servers. AWS",
@@ -52,7 +52,7 @@
             },
             "claims": [
                 {
-                    "text": "Lambda allows developers to run code without managing servers.",
+                    "text": "AWS Lambda allows developers to run code without managing servers.",
                     "supported": true
                 }
             ],
@@ -65,7 +65,7 @@
             "question": "Where can I store my files in the cloud?",
             "answerable": true,
             "expected_answer": "Amazon S3",
-            "generated_answer": "Amazon S3 is an object storage service. [Source 1]",
+            "generated_answer": "You can store your files in the cloud using Amazon S3, an object storage service [Source 1].",
             "retrieved_sources": [
                 {
                     "text": "Amazon S3 is an object storage service. AWS Lambda allows",
@@ -108,7 +108,7 @@
             "question": "How can I control user permissions?",
             "answerable": true,
             "expected_answer": "AWS IAM",
-            "generated_answer": "AWS IAM manages access and permissions for AWS resources. [Source 1]",
+            "generated_answer": "You can control user permissions by using AWS IAM to manage access and permissions for AWS resources. [Source 1]",
             "retrieved_sources": [
                 {
                     "text": "servers. AWS IAM manages access and permissions for AWS resources.",
